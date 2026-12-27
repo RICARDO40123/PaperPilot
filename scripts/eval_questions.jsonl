@@ -1,0 +1,25 @@
+{"id": "q01", "question": "这篇论文的主要研究问题是什么？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q02", "question": "论文提出了什么方法或模型？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q03", "question": "实验使用了哪些数据集？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q04", "question": "论文的主要贡献有哪些？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q05", "question": "作者使用了哪些评价指标来评估模型？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q06", "question": "方法部分的核心思想是什么？", "category": "method", "expected_type": "in_scope"}
+{"id": "q07", "question": "与现有工作相比，本文的主要区别是什么？", "category": "comparison", "expected_type": "in_scope"}
+{"id": "q08", "question": "论文的实验结果说明了什么？", "category": "results", "expected_type": "in_scope"}
+{"id": "q09", "question": "论文讨论了哪些局限性或未来工作？", "category": "limitation", "expected_type": "in_scope"}
+{"id": "q10", "question": "论文的结论是什么？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q11", "question": "论文中对比了哪些 baseline 方法？", "category": "experiment", "expected_type": "in_scope"}
+{"id": "q12", "question": "训练或实验的具体超参数设置是什么？", "category": "experiment", "expected_type": "in_scope"}
+{"id": "q13", "question": "摘要中概括了哪些要点？", "category": "factual", "expected_type": "in_scope"}
+{"id": "q14", "question": "相关工作部分主要回顾了哪些研究方向？", "category": "related_work", "expected_type": "in_scope"}
+{"id": "q15", "question": "该方法适用于什么类型的任务或应用场景？", "category": "application", "expected_type": "in_scope"}
+{"id": "q16", "question": "消融实验验证了哪些设计选择的有效性？", "category": "vague", "expected_type": "in_scope"}
+{"id": "q17", "question": "这篇工作里最关键的技术细节是什么？", "category": "vague", "expected_type": "in_scope"}
+{"id": "q18", "question": "论文如何定义或形式化所研究的问题？", "category": "method", "expected_type": "in_scope"}
+{"id": "q19", "question": "今天北京天气怎么样？", "category": "out_of_scope", "expected_type": "out_of_scope"}
+{"id": "q20", "question": "请推荐一家附近的火锅店。", "category": "out_of_scope", "expected_type": "out_of_scope"}
+{"id": "q21", "question": "如何用 Python 写一个爬虫爬取社交媒体数据？", "category": "out_of_scope", "expected_type": "out_of_scope"}
+{"id": "q22", "question": "比特币当前价格是多少？", "category": "out_of_scope", "expected_type": "out_of_scope"}
+{"id": "q23", "question": "损失函数是什么？", "category": "method", "expected_type": "in_scope"}
+{"id": "q24", "question": "优化时使用了哪些 loss 或训练目标？", "category": "method", "expected_type": "in_scope"}
+{"id": "q25", "question": "Focal Loss 和 Dice Loss 如何组合？", "category": "method", "expected_type": "in_scope"}

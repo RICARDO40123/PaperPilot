@@ -1,0 +1,51 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.streamlit/
+.idea/
+.vscode/
+.cursor/
+*.log
+logs/*
+!logs/.gitkeep
+.DS_Store
+Thumbs.db
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本地规划 / 实验笔记（不入库）
+plan.md
+final-plan.md
+plan2.md
+*-plan.md
+docs/
+
+# 第三方参考资料（不入库）
+paper-analyst/
+Agentic-RAG/
+
+# 占位目录
+prompts/
+
+# RAG 索引（按论文生成，不入库）
+data/rag_index/*
+!data/rag_index/.gitkeep
+
+# 本地下载的嵌入模型（体积较大，通过脚本下载）
+data/embeddings/*
+!data/embeddings/.gitkeep
+
+# RAG 离线评估输出
+scripts/eval_results/

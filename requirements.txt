@@ -1,0 +1,43 @@
+# PaperPilot — Python 3.10+
+# conda 激活你的环境后: pip install -r requirements.txt
+#
+# Windows 若 torch 安装失败，可先装 CPU 版再装其余依赖：
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+# --- Web ---
+streamlit>=1.33.0
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# --- HTTP（含 SOCKS 代理支持，避免系统 VPN/代理下 httpx 报 socksio 缺失）---
+httpx[socks]>=0.26.0
+httpcore>=1.0.0
+socksio>=1.0.0
+requests>=2.31.0
+
+# --- 配置 ---
+python-dotenv>=1.0.1
+
+# --- 解析 ---
+beautifulsoup4>=4.12.0
+pypdf>=4.0.0
+pymupdf>=1.24.0
+xlrd>=2.0.1
+
+# --- OpenAI 兼容协议客户端（可配合阿里云 DashScope compatible-mode）---
+openai>=1.30.0
+
+# --- RAG（分块 / 混合检索 / 问答 / Agentic）---
+numpy>=1.24.0
+torch>=2.0.0
+transformers>=4.38.0
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
+rank-bm25>=0.2.2
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# 可选：国内下载 BGE（scripts/download_bge_model.py 优先使用）
+# modelscope>=1.9.0
